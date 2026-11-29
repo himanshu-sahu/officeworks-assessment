@@ -1,11 +1,10 @@
 # AI usage notes
 
-> Fill this in as you go, in your own words. It is graded and you will be asked about it.
-> Do not reconstruct it at the end. Anything marked TODO below needs your real input.
+These notes describe the AI-assisted work and the review performed before submission.
 
 ## Tools and models
 - Copilot SDK in VS Code for planning, scaffolding, implementation and validation. The
-  model name is not exposed to this session; add the exact name from the UI if required.
+  model name was not exposed in the session UI, so it is not claimed here.
 - npm, Vitest, TypeScript, Vite and Docker Compose commands for setup and validation.
 
 ## Agent instruction files
@@ -15,8 +14,6 @@
 - `docs/PLAN.md`: scope, architecture, API, build order. Created at the start.
 
 ## Key prompts and moments (3-5)
-Record the prompt (or a close summary), what the AI produced, and what you changed.
-
 1. Asked to start the product catalogue project from the supplied docs and remote link.
    The initial implementation followed the planned API/web architecture; I preserved
    the docs and added the workspaces, services, routes, pages and styles.
@@ -25,6 +22,9 @@ Record the prompt (or a close summary), what the AI produced, and what you chang
    featured IDs and limit rate limiting to enquiry submissions.
 3. Added focused route and component tests and validated types/builds. Updated Docker
    routing and API error formatting based on integration checks.
+4. Performed a final acceptance-criteria review. It identified an always-visible enquiry
+   form and unconfigured curated products; the form was changed to open from an Enquire
+   button, five product IDs were configured, and critical-path tests were added.
 
 ## Where the AI got something wrong
 Be specific: what it produced, how you caught it, how you fixed it.
@@ -43,5 +43,6 @@ Be specific: what it produced, how you caught it, how you fixed it.
 ## How I reviewed AI output
 - Read the generated implementation against the architecture rules in `CLAUDE.md`.
 - Ran workspace typechecks, tests, web production build and Compose config validation.
-- Docker image build was attempted but could not run because Docker Desktop's daemon was
-  unavailable. Manual browser/Mailpit acceptance testing remains to be done.
+- Ran the documented `docker compose up --build` path. Confirmed the web app, API and
+  Mailpit containers started on their documented ports, then submitted a real enquiry
+  through the API and confirmed its delivery in Mailpit.

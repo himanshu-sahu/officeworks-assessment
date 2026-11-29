@@ -39,11 +39,11 @@ apps/web/src/
 | GET | `/health` | Liveness check |
 
 ## Acceptance criteria checklist
-- [ ] Home shows the 5 chosen featured products
-- [ ] Category page shows top rated products, then additional products
-- [ ] Search (on button click) shows only products matching the term
-- [ ] Product tile opens the product details page
-- [ ] Enquire button opens the form; submit emails the sales inbox and shows "Thank you"
+- [x] Home shows the 5 configured featured products
+- [x] Category page shows top rated products, then additional products
+- [x] Search (on button click) shows only products matching the term
+- [x] Product tile opens the product details page
+- [x] Enquire button opens the form; submit emails the sales inbox and shows "Thank you"
 
 ## Build order
 1. Scaffold: workspaces, tsconfig, docker compose, `.env.example`

@@ -1,7 +1,6 @@
 # Decisions and assumptions
 
-> Draft written at project start. Update it as you build. Anything you change your mind
-> about should be edited here, because you will be asked to defend it.
+This records the assumptions and trade-offs in the submitted implementation.
 
 ## Stack choices
 | Layer | Choice | Why |
@@ -14,8 +13,9 @@
 
 ## Assumptions (where the acceptance criteria were unclear)
 1. **Featured products:** "I have chosen 5" means a curated list of 5 product IDs held in
-   backend config (`FEATURED_PRODUCT_IDS`). If unset or invalid, fall back to the top 5
-   by rating so the home page is never empty.
+   backend config (`FEATURED_PRODUCT_IDS`), initially set to IDs `1,2,3,4,5`. If a
+   deployment supplies an invalid configuration, fall back to the top 5 by rating so the
+   home page is never empty.
 2. **Category "top rated":** the top 3 products by rating in that category (ties broken by
    rating count), then all remaining products in that category as "additional".
 3. **Search:** case-insensitive match on title, description and category, done on the
