@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { api } from "../api/client";
 
 export function EnquiryForm({ productId }: { productId: number }) {
+  const [isOpen, setIsOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -23,6 +24,7 @@ export function EnquiryForm({ productId }: { productId: number }) {
     }
   }
   if (submitted) return <p className="success-message" role="status">Thank you. Your enquiry has been sent.</p>;
+  if (!isOpen) return <button type="button" onClick={() => setIsOpen(true)}>Enquire</button>;
   return (
     <form className="enquiry-form" onSubmit={submit}>
       <h2>Enquire about this product</h2>

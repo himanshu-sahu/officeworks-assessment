@@ -8,11 +8,11 @@ Client, backend, and the reason for each choice.
 Link to the README run steps and the one command to start everything.
 
 ## Acceptance criteria
-- [ ] Home shows 5 featured products
-- [ ] Category page shows top rated, then additional products
-- [ ] Search returns only matching products
-- [ ] Product tile opens details page
-- [ ] Enquiry sends an email to the sales inbox and shows "Thank you"
+- [x] Home shows 5 featured products
+- [x] Category page shows top rated, then additional products
+- [x] Search returns only matching products
+- [x] Product tile opens details page
+- [x] Enquiry sends an email to the sales inbox and shows "Thank you"
 
 ## Design for growth
 How the product source, email provider and look and feel can be swapped.

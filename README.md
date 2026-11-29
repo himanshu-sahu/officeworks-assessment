@@ -5,10 +5,17 @@ Built as a foundation that can grow: the product data source, email provider and
 and feel are all swappable.
 
 ## Stack and why
-- **Client:** React + TypeScript (Vite)
-- **Backend:** Node.js + TypeScript (Fastify)
+- **Client: React + TypeScript (Vite).** It provides a fast, typed web foundation with
+  component boundaries that make the designer's eventual look and feel straightforward
+  to apply.
+- **Backend: Node.js + TypeScript (Fastify).** It keeps one language across the
+  repository while providing small, typed HTTP routes and schema validation at the API
+  boundary.
 - **Email (local):** Mailpit, a free local SMTP inbox
-- Reasons are in [docs/DECISIONS.md](./docs/DECISIONS.md).
+- **Run:** Docker Compose, so a reviewer can start the complete local stack with two
+  commands and no paid account.
+
+Further design trade-offs are documented in [docs/DECISIONS.md](./docs/DECISIONS.md).
 
 ## Run it (under 10 minutes)
 Requirements: Docker with Compose.

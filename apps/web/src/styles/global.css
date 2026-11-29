@@ -21,7 +21,7 @@ button { cursor: pointer; }
 .hero p { color: var(--color-muted); margin: 0 0 1.7rem; }
 .search-bar { display: flex; width: min(450px, 100%); background: white; padding: .35rem; border-radius: 5rem; border: 1px solid #dfe5df; }
 .search-bar input { border: 0; outline: 0; flex: 1; padding: 0 .9rem; min-width: 0; background: transparent; }
-.search-bar button, .enquiry-form button { border: 0; border-radius: 3rem; padding: .8rem 1.35rem; color: white; background: var(--color-brand); font-weight: 700; }
+.search-bar button, .enquiry-form button, .detail-copy > button { border: 0; border-radius: 3rem; padding: .8rem 1.35rem; color: white; background: var(--color-brand); font-weight: 700; }
 .content-section { padding: 4.5rem 0 5rem; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 1.5rem; }
 .section-heading h2, .content-section h2 { margin: .45rem 0 0; letter-spacing: -.04em; font-size: 1.75rem; }
@@ -49,6 +49,7 @@ button { cursor: pointer; }
 .detail-price { font-size: 1.55rem; font-weight: 800; }
 .description { color: var(--color-muted); line-height: 1.7; max-width: 600px; }
 .enquiry-form { margin-top: 2rem; padding: 1.5rem; background: white; border: 1px solid var(--color-border); border-radius: var(--radius-card); display: grid; gap: .9rem; max-width: 540px; }
+.detail-copy > button { margin-top: 2rem; }
 .enquiry-form h2 { margin: 0 0 .2rem; font-size: 1.2rem; }
 .enquiry-form label { display: grid; gap: .35rem; font-size: .78rem; font-weight: 700; }
 .enquiry-form input, .enquiry-form textarea { width: 100%; border: 1px solid var(--color-border); border-radius: .5rem; padding: .7rem; outline-color: var(--color-brand); }
